@@ -68,3 +68,6 @@ label{display:grid;gap:.3rem;font-weight:600;font-size:.9rem;color:var(--n)}inpu
 .hero{background-position:center right;min-height:clamp(420px,62vh,640px);display:flex;align-items:center}.hero .hgrid{grid-template-columns:1fr;width:min(1160px,100% - 2rem);margin-inline:auto}.hero .htxt{max-width:40rem}
 .hero::before{background:linear-gradient(90deg,rgba(255,255,255,.94) 0%,rgba(255,255,255,.78) 45%,rgba(255,255,255,.1) 100%)}
 @media(max-width:900px){.hero::before{background:linear-gradient(180deg,rgba(255,255,255,.9) 0%,rgba(255,255,255,.72) 100%)}.hero{min-height:0}}
+
+/* About section brand mark */
+.logo-photo{background:#fff!important;border:1px solid var(--ln)!important;display:grid!important;place-items:center}.logo-photo>img{position:relative!important;inset:auto!important;width:78%!important;height:78%!important;object-fit:contain!important;padding:1rem}
