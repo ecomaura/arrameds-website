@@ -20,7 +20,7 @@ var hs=d.querySelector('.hero');
 if(hs){var sl=[].slice.call(hs.querySelectorAll('.slide')),dt=[].slice.call(hs.querySelectorAll('.hdot')),pp=hs.querySelector('.hpp'),cur=0,tm,paused=false,hov=false,rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 function go(i){cur=(i+sl.length)%sl.length;sl.forEach(function(e,k){var on=k===cur;e.classList.toggle('is-on',on);e.setAttribute('aria-hidden',on?'false':'true');if('inert' in e)e.inert=!on});dt.forEach(function(e,k){e.setAttribute('aria-current',k===cur?'true':'false')})}
 function stop(){clearInterval(tm);tm=0}
-function play(){stop();if(!rm&&!paused&&!hov)tm=setInterval(function(){go(cur+1)},6500)}
+function play(){stop();if(!rm&&!paused&&!hov)tm=setInterval(function(){go(cur+1)},4000)}
 dt.forEach(function(e,k){e.addEventListener('click',function(){go(k);play()})});
 hs.querySelector('.hprev').addEventListener('click',function(){go(cur-1);play()});
 hs.querySelector('.hnext').addEventListener('click',function(){go(cur+1);play()});
